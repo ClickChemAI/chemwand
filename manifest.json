@@ -3,7 +3,7 @@
   "name": "chemwand",
   "display_name": "ChemWand",
   "version": "1.0.0",
-  "description": "Tell Claude what to draw, get an editable ChemDraw (CDXML) file.",
+  "description": "Free your hands from drawing chemical structures: describe the figure to Claude and get back an editable ChemDraw (CDXML) file.",
   "long_description": "ChemWand turns plain-language requests into publication-style chemistry figures saved as CDXML, the native editable format of ChemDraw: single structures, reaction schemes, multi-step routes, substrate-scope tables, catalytic cycles and radial figures. Every structure is checked by InChI round-trip before the file is written. Figures are saved to ~/chemwand_figures and opened in ChemDraw. Runs on your own computer; the only network call is the optional PubChem lookup by compound name.",
   "author": {
     "name": "Ge Zhang",

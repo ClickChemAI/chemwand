@@ -1,7 +1,7 @@
 [project]
 name = "chemwand"
 version = "1.0.0"
-description = "Tell Claude what to draw, get an editable ChemDraw (CDXML) file."
+description = "Free your hands from drawing chemical structures: describe the figure to Claude and get back an editable ChemDraw (CDXML) file."
 # 3.11-3.14: every pin below has wheels for these on macOS (arm64, x86_64) and
 # Windows; 3.10 is out because numpy 2.3.2 needs 3.11+. uv resolves for every
 # version in this range, so widening it needs that check redone. Only 3.13 is
