@@ -1,6 +1,6 @@
 # ChemWand User Guide
 
-ChemWand is an MCP tool that frees your hands from drawing chemical structures: describe the figure to Claude and get back an editable ChemDraw file.
+ChemWand is a tool that frees your hands from drawing chemical structures: describe the figure to Claude and get back an editable ChemDraw file.
 
 ## What ChemWand is
 
