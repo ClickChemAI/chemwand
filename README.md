@@ -1,6 +1,6 @@
 # ChemWand
 
-**Tell Claude what to draw. Get an editable ChemDraw file.**
+**Free your hands from drawing chemical structures: describe the figure to Claude and get back an editable ChemDraw file.**
 
 New here? The **[User Guide](USER_GUIDE.md)** walks through installation and everyday use, step by step.
 
