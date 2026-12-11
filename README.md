@@ -2,6 +2,12 @@
 
 **Free your hands from drawing chemical structures: describe the figure to Claude and get back an editable ChemDraw file.**
 
+
+
+https://github.com/user-attachments/assets/4a0cf834-dc99-464c-9952-6ce657c00bb6
+
+
+
 New here? The **[User Guide](USER_GUIDE.md)** walks through installation and everyday use, step by step.
 
 ChemWand is an extension for Claude that draws publication-style chemistry figures — structures,
